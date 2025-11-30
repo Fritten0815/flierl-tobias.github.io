@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Innenausbau Flierl Tobias | Regensburg</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #fff;
+}
+header {
+    background: #000;
+    padding: 80px 20px;
+    text-align: center;
+}
+header h1 {
+    font-size: 48px;
+    margin: 0;
+    color: #e6b400;
+}
+header p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+.button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 25px;
+    background: #e6b400;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+.section {
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+.section h2 {
+    color: #e6b400;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.card {
+    background: #1a1a1a;
+    padding: 20px;
+    border: 1px solid #333;
+    border-radius: 8px;
+}
+.card h3 {
+    margin-top: 0;
+    color: #e6b400;
+}
+footer {
+    background: #000;
+    padding: 30px;
+    text-align: center;
+    color: #aaa;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Innenausbau Flierl Tobias</h1>
+    <p>Trockenbau • Spachteln • Fliesen • Boden • Türen • Streichen</p>
+    <a class="button" href="tel:+4915755015018">Jetzt anrufen: +49 157 55015018</a>
+</header>
+
+<section class="section" id="leistungen">
+    <h2>Leistungen</h2>
+    <div class="services">
+        <div class="card"><h3>Trockenbau</h3><p>Wände, Decken, Abhängen, Entkoppeln.</p></div>
+        <div class="card"><h3>Spachtelarbeiten</h3><p>Q1–Q4, glatt und sauber.</p></div>
+        <div class="card"><h3>Grundierung & Ausgleich</h3><p>Selbstnivellierend, zementär, präzise vorbereitet.</p></div>
+        <div class="card"><h3>Bodenverlegung</h3><p>Laminat, Vinyl, Parkett, Fliesenböden.</p></div>
+        <div class="card"><h3>Fliesenarbeiten</h3><p>30×30, 30×60, 60×60, 80×80 – Innen & Außen.</p></div>
+        <div class="card"><h3>Silikonarbeiten</h3><p>Perfekte Anschluss- & Dehnfugen.</p></div>
+        <div class="card"><h3>Sockelleisten</h3><p>Montage sauber & millimetergenau.</p></div>
+        <div class="card"><h3>Türenmontage</h3><p>Innentüren, Zargen, Endmontage.</p></div>
+        <div class="card"><h3>Streichen</h3><p>Decken & Wände – sauber & deckend.</p></div>
+    </div>
+</section>
+
+<section class="section" id="ueber">
+    <h2>Über mich</h2>
+    <p>
+        Ich bin <strong>Flierl Tobias aus Regensburg</strong> und arbeite seit Jahren im Innenausbau.  
+        Ich biete saubere, schnelle Arbeit zu fairen Preisen – egal ob Trockenbau,
+        Spachteln, Fliesen oder komplette Renovierung von A bis Z.
+    </p>
+</section>
+
+<section class="section" id="kontakt">
+    <h2>Kontakt</h2>
+    <p><strong>Adresse:</strong> Grunewaldstr. 4, 93053 Regensburg</p>
+    <p><strong>Telefon:</strong> <a class="button" href="tel:+4915755015018">+49 157 55015018</a></p>
+    <p><strong>Termine:</strong> flexibel nach Vereinbarung</p>
+</section>
+
+<footer>
+    © 2025 Innenausbau Flierl Tobias – Regensburg
+</footer>
+
+</body>
+</html>
